@@ -1,0 +1,15 @@
+{
+  "schema": "verification-index/v1",
+  "project": "The Lamplight Repertory Cinema",
+  "updated_at": "2026-12-16T12:38:37.551149Z",
+  "packages": [
+    {
+      "id": "task-002-indie-cinema-program",
+      "path": "tasks/task-002-indie-cinema-program",
+      "status": "verified",
+      "revision": 1,
+      "score": 100,
+      "seal": "6ddba77cbb700b4ac5cfd6b3be40bde1701b0909dcb0eba3666002414fa0a0c2"
+    }
+  ]
+}
