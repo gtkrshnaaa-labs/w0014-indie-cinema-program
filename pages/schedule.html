@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Schedule | The Lamplight</title>
+    <meta name="description" content="Design stock independent cinema site with repertory film program, ticket stub tray, journal essays, and visit details." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="schedule" data-nav="schedule">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">Showtimes</p>
+        <h1>This week on the single screen.</h1>
+        <p class="lede">Evening shows at 18:30 and 21:00, with Sunday matinee at 15:00 and Friday late show at 23:00.</p>
+      </section>
+      <section class="section info-section" aria-label="Schedule">
+        <div class="info-block">
+          <h2>Weekly rhythm</h2>
+          <p>The program rotates Tuesday to Sunday with one late show on Friday.</p>
+          <div class="info-cards"><article class="info-card"><h3>Matinee</h3><p>Sunday 15:00, one film, tea in the lobby.</p></article><article class="info-card"><h3>Evening</h3><p>18:30 and 21:00 with a twenty-minute changeover.</p></article><article class="info-card"><h3>Late show</h3><p>Friday 23:00, double bill or cult print.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>Ticket holds</h2>
+          <p>Tickets on your tray are held at the box office until fifteen minutes before showtime. Bring your confirmation or just your name.</p>
+          <ul class="info-list"><li>Box office opens one hour before the first show</li><li>All seats are unassigned</li><li>Balcony open Friday to Sunday</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>Access and guidance</h2>
+          <p>The screen is step-free from the Lantern Street entrance. Captioning and audio description are listed on each film card where available.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
