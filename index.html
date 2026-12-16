@@ -14,78 +14,59 @@
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/site.css" />
   </head>
   <body data-page="home" data-nav="home">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
-    <main id="main-content" class="page-main" tabindex="-1">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero__inner">
-          <div class="hero__copy">
-            <p class="eyebrow">Single-screen repertory cinema</p>
-            <h1 id="hero-title">Old prints, new restorations, and late shows.</h1>
-            <p class="lede">A month-long program of eight films on one screen, with director notes, print details, and a box office that still prints real stubs.</p>
-            <div class="hero__actions">
-              <a class="btn btn--primary" href="pages/films.html">See this month program</a>
-              <a class="btn btn--ghost" href="pages/schedule.html">Read the schedule</a>
-            </div>
+        <main id="main-content" class="page-main" tabindex="-1">
+      <section class="cn-marquee" aria-label="Cinema announcement"><span>Now screening</span><span>One screen / 164 seats</span><span>Box office opens 16:30</span><span>Lantern Street</span></section>
+      <section class="cn-billboard" aria-labelledby="hero-title">
+        <div class="cn-billboard__times">
+          <p class="eyebrow">Today</p>
+          <ul><li><span>15:00</span> Matinee</li><li><span>18:30</span> Evening</li><li><span>21:00</span> Evening</li><li><span>23:00</span> Fri late</li></ul>
+          <p class="cn-billboard__small">Box office one hour before first show</p>
+        </div>
+        <div class="cn-billboard__title">
+          <p class="eyebrow">Single-screen repertory cinema</p>
+          <h1 id="hero-title">Old prints, new restorations, and late shows.</h1>
+          <p class="lede">A month-long program of eight films on one screen, with director notes, print details, and a box office that still prints real stubs.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="pages/films.html">See this month program</a>
+            <a class="btn btn--ghost" href="pages/schedule.html">Read the schedule</a>
           </div>
-          <div class="hero__media" style="--tint: #e8e2d6">
-            <img src="assets/images/items/midnight-train.png" alt="Midnight Train" width="720" height="720" decoding="async" />
-            <span class="badge">Restored 4K</span>
-          </div>
+        </div>
+        <figure class="cn-billboard__poster" style="--tint: #e8e2d6">
+          <img src="assets/images/items/midnight-train.png" alt="Midnight Train" width="720" height="720" decoding="async" />
+          <figcaption><strong>Midnight Train</strong><span>Restored 4K</span></figcaption>
+        </figure>
+      </section>
+      <section class="cn-timetable" aria-labelledby="cn-timetable-title">
+        <div class="section-heading"><h2 id="cn-timetable-title">Today at the Lamplight.</h2><a class="text-link" href="pages/schedule.html">Full week grid</a></div>
+        <div class="cn-timetable__rows">
+          <div><span>15:00</span><strong>The Clockmaker Daughter</strong><em>35mm / Matinee</em><b>Seats free</b></div>
+          <div><span>18:30</span><strong>Midnight Train</strong><em>4K / Noir cycle</em><b>Few left</b></div>
+          <div><span>21:00</span><strong>Salt Road</strong><em>DCP / Documentary</em><b>Seats free</b></div>
+          <div><span>23:00</span><strong>Double Bill: Renegade</strong><em>35mm / Late show</em><b>Balcony</b></div>
         </div>
       </section>
-
-      <section class="section" aria-labelledby="featured-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Featured</p>
-            <h2 id="featured-title">Start with three The Lamplight picks.</h2>
-          </div>
-          <a class="text-link" href="pages/films.html">View all</a>
-        </div>
+      <section class="cn-features" aria-labelledby="featured-title">
+        <div class="section-heading"><div><p class="eyebrow">In focus</p><h2 id="featured-title">Start with three The Lamplight picks.</h2></div><a class="text-link" href="pages/films.html">Read the program</a></div>
         <div id="featured-grid" class="item-grid item-grid--three"></div>
       </section>
-
-      <section class="story-band" aria-labelledby="story-title">
-        <div class="story-band__inner">
-          <div>
-            <p class="eyebrow">About the The Lamplight list</p>
-            <h2 id="story-title">One screen, a careful projector, and nothing else on.</h2>
-            <p>The Lamplight is run by projectionists and programmers who believe a film should be seen with an audience and on film whenever possible. We book one cycle at a time and give each film a proper run.</p>
-            <a class="text-link" href="pages/journal.html">Read projection notes</a>
-          </div>
-          <dl class="fact-row"><div><dt>Screen</dt><dd>One, 164 seats</dd></div><div><dt>Box office</dt><dd>Opens 16:30</dd></div><div><dt>Late show</dt><dd>Friday 23:00</dd></div></dl>
-        </div>
+      <section class="cn-notes" aria-labelledby="story-title">
+        <div class="cn-notes__quote"><span aria-hidden="true">“</span><h2 id="story-title">One screen, a careful projector, and nothing else on.</h2></div>
+        <div class="cn-notes__body"><p>The Lamplight is run by projectionists and programmers who believe a film should be seen with an audience and on film whenever possible. We book one cycle at a time and give each film a proper run.</p><a class="text-link" href="pages/journal.html">Read projection notes</a><dl class="cn-notes__facts"><div><dt>Screen</dt><dd>One, 164 seats</dd></div><div><dt>Box office</dt><dd>Opens 16:30</dd></div><div><dt>Late show</dt><dd>Friday 23:00</dd></div></dl></div>
       </section>
-
-      <section class="section" aria-labelledby="home-journal-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Projection notes</p>
-            <h2 id="home-journal-title">Notes from the booth and the program.</h2>
-          </div>
-          <a class="text-link" href="pages/journal.html">Read all notes</a>
-        </div>
+      <section class="cn-journal" aria-labelledby="home-journal-title">
+        <div class="section-heading"><div><p class="eyebrow">Projection notes</p><h2 id="home-journal-title">Notes from the booth and the program.</h2></div><a class="text-link" href="pages/journal.html">All journal issues</a></div>
         <div id="journal-preview" class="journal-preview"></div>
       </section>
-
-      <section class="visit-band" aria-labelledby="visit-title">
-        <div class="visit-band__inner">
-          <div>
-            <p class="eyebrow">Visit</p>
-            <h2 id="visit-title">Find the red marquee on Lantern Street.</h2>
-            <p>The box office opens an hour before the first show. Cash and card accepted, and the balcony is open on weekends.</p>
-          </div>
-          <div class="visit-band__meta">
-            <div><span>Box office</span><strong>16:30 daily</strong></div><div><span>Screen</span><strong>Lantern Street</strong></div>
-            <a class="btn btn--primary btn--sm" href="pages/visit.html">Plan your visit</a>
-          </div>
-        </div>
+      <section class="cn-boxoffice" aria-labelledby="visit-title">
+        <div class="cn-boxoffice__label">Box office</div>
+        <div class="cn-boxoffice__body"><h2 id="visit-title">Find the red marquee on Lantern Street.</h2><p>The box office opens an hour before the first show. Cash and card accepted, and the balcony is open on weekends.</p><div class="cn-boxoffice__meta"><div><span>Box office</span><strong>16:30 daily</strong></div><div><span>Screen</span><strong>Lantern Street</strong></div><a class="btn btn--primary btn--sm" href="pages/visit.html">Plan your visit</a></div></div>
       </section>
     </main>
 
