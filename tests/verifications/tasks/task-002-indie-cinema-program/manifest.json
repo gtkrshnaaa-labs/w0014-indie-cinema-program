@@ -26,16 +26,16 @@
     "title": "The Lamplight Repertory Cinema complete site from PRD",
     "summary": "Design stock independent cinema site with repertory film program, ticket stub tray, journal essays, and visit details.",
     "status": "verified",
-    "revision": 1,
-    "created_at": "2026-12-16T12:38:36.576833Z",
-    "sealed_at": "2026-12-16T12:38:36.576833Z"
+    "revision": 2,
+    "created_at": "2026-12-16T21:58:35.944677Z",
+    "sealed_at": "2026-12-16T21:58:35.944677Z"
   },
   "project": {
     "name": "The Lamplight Repertory Cinema",
     "path": "w0014-indie-cinema-program",
     "branch": "devv",
-    "commit": "776100c10d054231da9610b5c4eea1f2f792a68b",
-    "task_file": "tasks/003-unique-original-redesign.md"
+    "commit": "8a3bf9d9dae8e09b5abb7c4be9d4624ae6e18f5d",
+    "task_file": "tasks/003-redesign-unique-layout-and-sections.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -50,8 +50,8 @@
   "tests": {
     "command": "npx playwright test --config tests/playwright.config.js",
     "spec": "tests/e2e/site.spec.js",
-    "expected": 11,
-    "passed": 11,
+    "expected": 10,
+    "passed": 10,
     "failed": 0,
     "flaky": 0
   },
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7b258abdd99e7bea74bcaff43856dcb550f854e98e0bb332b67155fe5b205920",
-      "bytes": 389674
+      "sha256": "abe46907e9530205298eb9565889bf8c5aaa0f16d61c0d740932f76ce95fa93e",
+      "bytes": 401853
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "aaad474b2d5f6610307cff9029a2df8b91c2ed2723e13aabb0ef4a3d2be0ce20",
-      "bytes": 284686
+      "sha256": "c3828daa941240e183bb8250b4d75d0b6d17198a1513bce1c27df02abe2f1b97",
+      "bytes": 305045
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/films.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "92fa257ffae675458017373fd1a4a7df50ac664638a2c6f621b2f51b850ae9c0",
-      "bytes": 261338
+      "sha256": "a0da78e53f51a9c54a3deb69ee1a7877cbe9abfb41aa3133a0fac1d2fb6250a1",
+      "bytes": 247770
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-001/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/films.html",
       "feature": "catalog",
@@ -150,13 +150,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0c4bbc11d1c0b026c72199f32efd1cbe9610022488fab479d87c6fadd448e55b",
-      "bytes": 223131
+      "sha256": "ae9c723cf59145b921c289e25be3656c141eb07571bdec9fd49ad2bb1aeaa867",
+      "bytes": 167665
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-001/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/films.html",
       "feature": "search",
@@ -170,13 +170,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "65ad71bbe69fee218c0c985c96afc2dba9c5fc62b9ff4ed8c1d6b41260eb7abf",
-      "bytes": 121729
+      "sha256": "70a6122f61f0a94403c82c527a5f2a30ef6d1700dd5cf28e576300f90510d13c",
+      "bytes": 104735
     },
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-001/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/films.html",
       "feature": "filter",
@@ -190,13 +190,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "c861ce7dcc9de2b46aee81dc52bf9c01638c2569b113c418217be80e0dce94fc",
-      "bytes": 121097
+      "sha256": "137279ed16290cdbd627295f80497032ffdc28ce53cb76e2fc1c06dfe7db7aa1",
+      "bytes": 104350
     },
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-001/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/films.html",
       "feature": "search",
@@ -210,13 +210,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "db279db7708ad288d608ec8cec7ac0b635cdbbdabf086843a146795221995862",
-      "bytes": 119928
+      "sha256": "113eec277a653061a55d024689b8635e3cb12622d1ea4db2f4f3b395e630b1ab",
+      "bytes": 110336
     },
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-001/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/films.html",
       "feature": "quick look dialog",
@@ -230,13 +230,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f08f2dc09cdcb161f98b26fe7eb5f106c41e2227cc4dde32d60e77bea26da007",
-      "bytes": 102840
+      "sha256": "f9ae026e49e917e79b5ba9e0dd1ba42e807838678a42f170a4bb1e10acb21149",
+      "bytes": 94642
     },
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/films.html",
       "feature": "tray drawer",
@@ -250,13 +250,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "726a138a79c47c96a16e40ba2bfbc6aa271aaac4ac6da88b210f8ddde34ae618",
-      "bytes": 90733
+      "sha256": "e67596c698c1b207d115301578fbeb13681be1dc450806e7c09dfbf95f055416",
+      "bytes": 100371
     },
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/films.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f44c07cbb9849bd51fd22e7c7881ab930dc436c52f5512605cd934aa8706535c",
-      "bytes": 90987
+      "sha256": "d8df7b24a2075c511ac63e3dd7be3fb53a78a110b64900a5159f41746687960f",
+      "bytes": 98421
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-001/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/films.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "134a96b6378a7f10c75c892b5d5cfe283e1659cceeddbbefc9bedd4d8128e52b",
-      "bytes": 261990
+      "sha256": "057b1fe09bde97aa822e3916ddd57abc9925f5e056623d92bb62449272efeaa1",
+      "bytes": 248943
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-001/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/films/midnight-train.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7110e04a9520bb9f79b201ae2a14baaa5154369e4a9b3cad360c19c7c4f93983",
-      "bytes": 228921
+      "sha256": "5879b7dbdb9685da25a3dee877173a6ce879a4d427028138f0e16f9e3914e8e5",
+      "bytes": 222542
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-001/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/films/midnight-train.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0e58d26b64fd68b231fd45659c6dfb3bdfa4aefa333d26577fbc64de27c60a88",
-      "bytes": 185049
+      "sha256": "28811536ebfbf2c63603787ec1e254b50757f8b535d24b9950fdb2ca6820d8ee",
+      "bytes": 170201
     },
     {
       "id": "journal-index",
       "file": "14-journal-index.jpg",
-      "relativePath": "screenshots/run-001/14-journal-index.jpg",
+      "relativePath": "screenshots/run-002/14-journal-index.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -350,13 +350,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "dd4fd899816c0d2f387fa451df833ac861ebd2023bb386a5e170d3f2425a4277",
-      "bytes": 219947
+      "sha256": "34047ec1468ce85eacb5894eddbc9d488a9ba6128097c276ab98f16f80d586b1",
+      "bytes": 195733
     },
     {
       "id": "journal-post",
       "file": "15-journal-post.jpg",
-      "relativePath": "screenshots/run-001/15-journal-post.jpg",
+      "relativePath": "screenshots/run-002/15-journal-post.jpg",
       "state": "desktop",
       "page": "/pages/journal/checking-a-print.html",
       "feature": "journal article",
@@ -370,13 +370,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "bfdf526e6cd98076cd63f584b14ef84ff0891957b67702388562e43e14d838a8",
-      "bytes": 144140
+      "sha256": "bb786e40259a364aa274261bf8f922089ac72d1abcd8c238d6dd6d5430f09a94",
+      "bytes": 151758
     },
     {
       "id": "schedule-desktop",
       "file": "16-schedule-desktop.jpg",
-      "relativePath": "screenshots/run-001/16-schedule-desktop.jpg",
+      "relativePath": "screenshots/run-002/16-schedule-desktop.jpg",
       "state": "desktop",
       "page": "/pages/schedule.html",
       "feature": "schedule",
@@ -390,13 +390,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "ec2f02172de807e96a95123635dff7f76406e676bce641d619858949d95008d1",
-      "bytes": 163440
+      "sha256": "fdd03978e7f3e1a3034f3e61ec40e066b086e771543fe4a6d3b586bc0fca8c7c",
+      "bytes": 149784
     },
     {
       "id": "visit-desktop",
       "file": "17-visit-desktop.jpg",
-      "relativePath": "screenshots/run-001/17-visit-desktop.jpg",
+      "relativePath": "screenshots/run-002/17-visit-desktop.jpg",
       "state": "desktop",
       "page": "/pages/visit.html",
       "feature": "visit",
@@ -410,20 +410,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a393356d915eda8bd24bc56ede9ec6e8561cfd2f467c59b66f5b2c8b4d2fa3a3",
-      "bytes": 156434
+      "sha256": "991517865e707a44681b7594d4360dc01353950386639f979f8c9ef8767eb11b",
+      "bytes": 149025
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T12:38:36.576833Z",
-    "markdownSha256": "ec3c2aaa147e9681c9109b04b37eab888dcf88a0ba3c498f0cbb6520bb43d46d",
-    "pdfSha256": "19d4a7c6489ac2537647c123acae791241ac02aa1d78cbe52c352a2792809a28",
-    "seal": "6ddba77cbb700b4ac5cfd6b3be40bde1701b0909dcb0eba3666002414fa0a0c2"
+    "runAt": "2026-12-16T21:58:35.944677Z",
+    "markdownSha256": "2a9c127e4dce781292fd43de8f2302dc7cce4cc11b4abaeb8c9b3b8cc7b5823b",
+    "pdfSha256": "89a57cef74993dbf0b821c44bd3cbe4a0bc2f5a32b70b0e2e5487ef53aa74e71",
+    "seal": "8a71d307fa4781be6de8b40a347947aa631a20658aa068e460946a095f1543eb"
   },
   "summary": {
     "total": 17,
@@ -442,11 +442,19 @@
       "runId": "run-001",
       "date": "2026-12-16T12:38:36.576833Z",
       "summary": "Initial sealed verification package with 17 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-16T21:58:35.944677Z",
+      "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 17 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "6ddba77cbb700b4ac5cfd6b3be40bde1701b0909dcb0eba3666002414fa0a0c2",
+    "digest": "8a71d307fa4781be6de8b40a347947aa631a20658aa068e460946a095f1543eb",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }

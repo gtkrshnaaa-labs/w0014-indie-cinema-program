@@ -2,16 +2,16 @@
   "schema": "verification-global-manifest/v2",
   "status": "verified",
   "score": 100,
-  "updated_at": "2026-12-16T12:38:37.551149Z",
+  "updated_at": "2026-12-16T21:58:36.932786Z",
   "project": "The Lamplight Repertory Cinema",
   "packages": [
     {
       "id": "task-002-indie-cinema-program",
       "path": "tasks/task-002-indie-cinema-program",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
       "evidence": "17/17",
-      "seal": "6ddba77cbb700b4ac5cfd6b3be40bde1701b0909dcb0eba3666002414fa0a0c2"
+      "seal": "8a71d307fa4781be6de8b40a347947aa631a20658aa068e460946a095f1543eb"
     }
   ],
   "totals": {
@@ -22,5 +22,5 @@
     "tests_total": 11,
     "accessibility_violations": 0
   },
-  "seal": "5ed208547aedd686fc4711a76f82c15625f251f30ae4a7ef24060c7cf25eff4d"
+  "seal": "dde4a1aba015194a4b67e6a7b6b6ccf198e60b8454f8a22b04df33882b1c70c1"
 }
