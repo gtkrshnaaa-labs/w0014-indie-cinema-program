@@ -1,0 +1,18 @@
+{
+  "name": "w0014-indie-cinema-program",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Design stock independent cinema site with repertory film program, ticket stub tray, journal essays, and visit details.",
+  "scripts": {
+    "serve": "python3 -m http.server 4323 --bind 127.0.0.1",
+    "render:items": "node scripts/tools/render-items.js && python3 scripts/tools/optimize-items.py",
+    "test": "playwright test --config tests/playwright.config.js",
+    "test:headed": "playwright test --config tests/playwright.config.js --headed"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "three": "0.187.0"
+  },
+  "author": "gtkrshnaaa"
+}
