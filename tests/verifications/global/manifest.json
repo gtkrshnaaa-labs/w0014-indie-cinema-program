@@ -1,26 +1,64 @@
 {
-  "schema": "verification-global-manifest/v2",
-  "status": "verified",
-  "score": 100,
-  "updated_at": "2026-12-16T21:58:36.932786Z",
-  "project": "The Lamplight Repertory Cinema",
-  "packages": [
+  "project": "w0014-indie-cinema-program",
+  "designSystem": "default-monochrome-light",
+  "generatedAt": "2027-01-01T09:03:20.083Z",
+  "screenshots": [
     {
-      "id": "task-002-indie-cinema-program",
-      "path": "tasks/task-002-indie-cinema-program",
-      "revision": 2,
-      "score": 100,
-      "evidence": "17/17",
-      "seal": "8a71d307fa4781be6de8b40a347947aa631a20658aa068e460946a095f1543eb"
+      "id": "01",
+      "file": "screenshots/w0014-indie-cinema-program/01-home-hero-desktop.jpg",
+      "label": "Home Hero (Desktop 1440x900)",
+      "bytes": 134041,
+      "sha256": "0fa236c1a1f8c6373e52f687b9516955e118dc1893f57ddb141fa66572c3b0ac"
+    },
+    {
+      "id": "02",
+      "file": "screenshots/w0014-indie-cinema-program/02-home-full-desktop.jpg",
+      "label": "Home Full Page (Desktop)",
+      "bytes": 497835,
+      "sha256": "d7925225fd0eeffa078d369a6e38f00e11fe8b5d215851286a3a4d2308daf5fc"
+    },
+    {
+      "id": "03",
+      "file": "screenshots/w0014-indie-cinema-program/03-catalog-desktop.jpg",
+      "label": "Catalog (pages/films.html)",
+      "bytes": 311730,
+      "sha256": "8b5184667a3d087c7adf1beb8d01852bdf1abe3140bf35330f11e534c04dc8f8"
+    },
+    {
+      "id": "04",
+      "file": "screenshots/w0014-indie-cinema-program/05-detail-desktop.jpg",
+      "label": "Item Detail (Midnight Train)",
+      "bytes": 291935,
+      "sha256": "30addca166027f289420246b33d4e297c944b6a4df0262303d63452e9b368da4"
+    },
+    {
+      "id": "05",
+      "file": "screenshots/w0014-indie-cinema-program/06-journal-desktop.jpg",
+      "label": "Journal Index (pages/journal.html)",
+      "bytes": 253324,
+      "sha256": "0850c5d260bef15657c6ac881506c2d67c4292cb5e560e58189c09c173cc0456"
+    },
+    {
+      "id": "06",
+      "file": "screenshots/w0014-indie-cinema-program/07-article-desktop.jpg",
+      "label": "Journal Article (pages/journal/checking-a-print.html)",
+      "bytes": 182808,
+      "sha256": "2b4c9f3f7221b33ea3f085a51a0f8f522f0eb2dffc00c176ea065dee51eb3643"
+    },
+    {
+      "id": "07",
+      "file": "screenshots/w0014-indie-cinema-program/08-home-hero-mobile.jpg",
+      "label": "Home Hero (Mobile 390x844)",
+      "bytes": 49179,
+      "sha256": "574046a95c2cbc47ed62478e23c256450ff6a476eeca870c3d740267d081acf9"
+    },
+    {
+      "id": "08",
+      "file": "screenshots/w0014-indie-cinema-program/09-home-full-mobile.jpg",
+      "label": "Home Full Page (Mobile)",
+      "bytes": 376004,
+      "sha256": "ab0ec6d4bd73f18eb64b760a7b1ac4ac07adf7affe2c88d932d9136ff174f81f"
     }
   ],
-  "totals": {
-    "sealed_packages": 1,
-    "packages_at_100": 1,
-    "evidence_passed": 17,
-    "tests_passed": 11,
-    "tests_total": 11,
-    "accessibility_violations": 0
-  },
-  "seal": "dde4a1aba015194a4b67e6a7b6b6ccf198e60b8454f8a22b04df33882b1c70c1"
+  "browserErrors": []
 }

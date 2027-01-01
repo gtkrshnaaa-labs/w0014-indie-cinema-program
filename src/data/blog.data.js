@@ -15,7 +15,7 @@
       "Then we thread up and run a short test loop. It is the least glamorous part of the job and the reason the shows feel smooth."
     ],
     "related": "the-clockmakers-daughter",
-    "image": "assets/images/items/the-clockmakers-daughter.png"
+    "image": "assets/images/items/the-clockmakers-daughter.jpg"
   },
   {
     "slug": "why-we-book-cycles",
@@ -30,7 +30,7 @@
       "It means we say no to many good films, but the program starts to feel like a season rather than a list."
     ],
     "related": "midnight-train",
-    "image": "assets/images/items/midnight-train.png"
+    "image": "assets/images/items/midnight-train.jpg"
   },
   {
     "slug": "the-late-show-tradition",
@@ -45,7 +45,7 @@
       "Double bills stay on film when we can, and the bar stays open between reels."
     ],
     "related": "double-bill-renegade",
-    "image": "assets/images/items/double-bill-renegade.png"
+    "image": "assets/images/items/double-bill-renegade.jpg"
   },
   {
     "slug": "showing-a-new-film",
@@ -60,7 +60,7 @@
       "The director is coming for the opening night. Stay after the film for a short talk in the lobby."
     ],
     "related": "summer-of-borrowed-coats",
-    "image": "assets/images/items/summer-of-borrowed-coats.png"
+    "image": "assets/images/items/summer-of-borrowed-coats.jpg"
   }
 ];
 })(window.LamplightApp = window.LamplightApp || {});

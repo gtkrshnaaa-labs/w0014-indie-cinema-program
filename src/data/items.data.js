@@ -19,8 +19,8 @@
       "96 min",
       "4K restoration"
     ],
-    "tint": "#e8e2d6",
-    "image": "assets/images/items/midnight-train.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/midnight-train.jpg",
     "facts": [
       [
         "Director",
@@ -77,8 +77,8 @@
       "102 min",
       "DCP"
     ],
-    "tint": "#e9dfd4",
-    "image": "assets/images/items/summer-of-borrowed-coats.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/summer-of-borrowed-coats.jpg",
     "facts": [
       [
         "Director",
@@ -135,8 +135,8 @@
       "88 min",
       "35mm print"
     ],
-    "tint": "#e6dfd1",
-    "image": "assets/images/items/the-clockmakers-daughter.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/the-clockmakers-daughter.jpg",
     "facts": [
       [
         "Director",
@@ -193,8 +193,8 @@
       "89 min",
       "DCP"
     ],
-    "tint": "#ebe0d4",
-    "image": "assets/images/items/salt-road.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/salt-road.jpg",
     "facts": [
       [
         "Director",
@@ -251,8 +251,8 @@
       "94 min",
       "35mm double bill"
     ],
-    "tint": "#e7ddd4",
-    "image": "assets/images/items/double-bill-renegade.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/double-bill-renegade.jpg",
     "facts": [
       [
         "Director",
@@ -309,8 +309,8 @@
       "106 min",
       "35mm print"
     ],
-    "tint": "#e6e0d5",
-    "image": "assets/images/items/glass-courtyard.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/glass-courtyard.jpg",
     "facts": [
       [
         "Director",
@@ -367,8 +367,8 @@
       "74 min",
       "DCP"
     ],
-    "tint": "#e9e2d9",
-    "image": "assets/images/items/night-bus-documentary.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/night-bus-documentary.jpg",
     "facts": [
       [
         "Director",
@@ -425,8 +425,8 @@
       "68 min",
       "DCP"
     ],
-    "tint": "#ebe4da",
-    "image": "assets/images/items/the-long-projection.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/the-long-projection.jpg",
     "facts": [
       [
         "Director",
